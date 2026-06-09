@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Manimaran 👋
 
-<!--
-**Manimaran789/Manimaran789** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Artificial Intelligence & Data Science Student
 
-Here are some ideas to get you started:
+## About Me
+- Passionate about AI and Machine Learning
+- Learning Data Science and Deep Learning
+- Building real-world AI projects
+- Interested in Data Analytics and Generative AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python
+- SQL
+- Machine Learning
+- Data Analysis
+- Pandas
+- NumPy
+- TensorFlow
+- Git & GitHub
+
+## Featured Projects
+### Carbon Emission Prediction
+Predicting CO₂ levels using Machine Learning.
+
+### Plant Disease Detection
+CNN-based image classification for plant diseases.
+
+### Data Analysis Dashboard
+Interactive dashboard using Python and visualization tools.
+
+## Connect With Me
+
+LinkedIn:
+www.linkedin.com/in/manimaran-ml
+
+GitHub:
+github.com/Manimaran789
