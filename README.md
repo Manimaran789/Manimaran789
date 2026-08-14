@@ -1,31 +1,52 @@
 # Hi, I'm Manimaran 👋
 
-🎓 B.Tech Artificial Intelligence & Data Science Student
+B.Tech Artificial Intelligence & Data Science student focused on
+Data Analytics, Machine Learning and Generative AI.
 
-## About Me
-- Passionate about AI and Machine Learning
-- Learning Data Science and Deep Learning
-- Building real-world AI projects
-- Interested in Data Analytics and Generative AI
+## What I Build
 
-## Skills
-- Python
-- SQL
-- Machine Learning
-- Data Analysis
-- Pandas
-- NumPy
-- GitHub
+📊 Data Analytics & Visualization
+🤖 Machine Learning Applications
+🧠 Generative AI & RAG Systems
+🐍 Python Data Projects
+
+## Tech Stack
+
+Languages
+Python | SQL
+
+Data
+Pandas | NumPy | Matplotlib
+
+Machine Learning
+Scikit-learn
+
+AI
+RAG | LLM Applications
+
+Visualization
+Power BI
+
+Tools
+GitHub | Jupyter | Google Colab
 
 ## Featured Projects
-### Carbon Emission Prediction
-Predicting CO₂ levels using Machine Learning.
 
-### Plant Disease Detection
-CNN-based image classification for plant diseases.
+### 🧠 RAG-Based Book Summary
+Document question answering and book insight generation using RAG.
 
-### Data Analysis Dashboard
-Interactive dashboard using Python and visualization tools.
+### 💰 AI Financial Risk Analyzer
+Machine learning based financial risk prediction system.
+
+### 📊 Data Analytics Dashboard
+Interactive analytics and visualization project.
+
+## Currently Learning
+
+Advanced SQL
+Machine Learning
+Generative AI
+Cloud Deployment
 
 ## Connect With Me
 
