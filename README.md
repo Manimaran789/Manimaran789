@@ -15,8 +15,7 @@
 - Data Analysis
 - Pandas
 - NumPy
-- TensorFlow
-- Git & GitHub
+- GitHub
 
 ## Featured Projects
 ### Carbon Emission Prediction
